@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom animation durations if needed */
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  /* Overriding standard lime with the exact fluorescent neon (#CCFF00) from the design */
+  --color-lime-50: #fbfec4;
+  --color-lime-100: #f6fc89;
+  --color-lime-200: #ecfa50;
+  --color-lime-300: #dafa24;
+  --color-lime-400: #CCFF00;
+  --color-lime-500: #bada00;
+  --color-lime-600: #93ad00;
+  --color-lime-700: #718500;
+  --color-lime-800: #546300;
+  --color-lime-900: #3a4505;
+  --color-lime-950: #1b2100;
+
+  /* Override dark zinc bg to match the design's #050505 */
+  --color-zinc-950: #050505;
+}
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #f4f4f5;
+    font-family: var(--font-sans);
+  }
+}
+
+

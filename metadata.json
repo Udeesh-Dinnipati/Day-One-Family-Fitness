@@ -1,0 +1,6 @@
+{
+  "name": "Day One Family Fitness",
+  "description": "The official website for Day One Family Fitness in Lampasas, TX. Includes training programs, trainer profiles, interactive timetable, BMI calculator, pricing plans, and booking form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
